@@ -2,14 +2,20 @@ Welcome to the VisualisierungReddit wiki!
 
 # Visualisierung von Reddit Daten
 
-## Darstellungseigenschaften
+## Darstellung
 
 * Zentrum: Eine Submission / Ein Beitrag
-* darum liegende Schichten: Kommentare:
-  1. Schicht: Kommentaren die direkt auf  den Beitrag verfasst wurden
-  2. Schicht: Kommentare, die auf Kommentare der Schicht 1 verfasst wurden
-  3. Schicht: analog zur zweiten Ebene in Bezug auf Schicht 2
+* darum liegende Schichten: Kommentare
+
+### Schichtmodell
+
+0. Schicht: Beitragsknoten
+1. Schicht: Kommentaren die direkt auf  den Beitrag verfasst wurden
+2. Schicht: Kommentare, die auf Kommentare der Schicht 1 verfasst wurden
+3. Schicht: analog zur zweiten Ebene in Bezug auf Schicht 2
 ...
+
+### Eigenschaften
 
 * Schichten haben gleiche Abstände (ggf. Begrenzung auf maximal angezeigte Kommentare pro Schicht)
 
@@ -19,6 +25,6 @@ Welcome to the VisualisierungReddit wiki!
 * Durch Anvisieren eines Knotens, werden alle anderen Knoten (Kommentare) des selben Autors in einer Farbe (der Außenkante?) hervorgehoben.
 * Es können mehrere Autoren als Marke gesetzt und deren Knoten hervorgehoben werden.
 
-* KAMERA:
-  * Zoom-Funktion bei Anvisieren eines Knotens
-  * Freie Kamerafahrt durch das Modell möglich
+#### KAMERA:
+* Zoom-Funktion bei Anvisieren eines Knotens
+* Freie Kamerafahrt durch das Modell möglich
