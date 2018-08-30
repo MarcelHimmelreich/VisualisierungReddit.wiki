@@ -17,14 +17,14 @@ Welcome to the VisualisierungReddit wiki!
 
 ### Eigenschaften
 
-* Schichten haben gleiche Abstände (ggf. Begrenzung auf maximal angezeigte Kommentare pro Schicht)
-
+* Schichten haben gleiche Abstände (ggf. Begrenzung auf maximal angezeigte Kommentare pro Schicht).
 * Beitrag und Kommentare werden jeweils durch einen Knoten repräsentiert.
 * Dieser hat den Avatar des jeweiligen Autors als Textur.
+* Knoten sind unterschiedlich groß abhängig von den Upvotes.
 * Im Knoten sind alle dazugehörigen Daten gespeichert. Ansicht in weiterem Fenster erst verfügbar durch Klick.
 * Durch Anvisieren eines Knotens, werden alle anderen Knoten (Kommentare) des selben Autors in einer Farbe (der Außenkante?) hervorgehoben.
 * Es können mehrere Autoren als Marke gesetzt und deren Knoten hervorgehoben werden.
 
 #### KAMERA:
-* Zoom-Funktion bei Anvisieren eines Knotens
-* Freie Kamerafahrt durch das Modell möglich
+* Zoom-Funktion bei Anvisieren eines Knotens.
+* Freie Kamerafahrt durch das Modell möglich.
