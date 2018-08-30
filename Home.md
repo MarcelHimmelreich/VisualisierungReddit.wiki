@@ -7,7 +7,7 @@ Welcome to the VisualisierungReddit wiki!
 * Zentrum: Eine Submission / Ein Beitrag
 * darum liegende Schichten: Kommentare
 
-### Schichtmodell
+### Schichtenmodell
 
 0. Schicht: Beitragsknoten
 1. Schicht: Kommentaren die direkt auf  den Beitrag verfasst wurden
@@ -18,6 +18,7 @@ Welcome to the VisualisierungReddit wiki!
 ### Eigenschaften
 
 * Schichten haben gleiche Abstände (ggf. Begrenzung auf maximal angezeigte Kommentare pro Schicht).
+* Zusammengehörige Kommentare werden mit Kanten verbunden.
 * Beitrag und Kommentare werden jeweils durch einen Knoten repräsentiert.
 * Dieser hat den Avatar des jeweiligen Autors als Textur.
 * Knoten sind unterschiedlich groß abhängig von den Upvotes.
