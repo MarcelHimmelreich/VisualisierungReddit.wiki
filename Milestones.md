@@ -8,4 +8,4 @@
 ## Josef
 * Struktur und Implementierung des Interfaces
 * Kamerasteuerung
-(* Animationen)
+* Zusatz: Animationen
