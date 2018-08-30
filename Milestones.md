@@ -3,6 +3,7 @@
 ## Marcel
 * Visualisierung der Reddit-Daten in Graphenstruktur (Schichtenmodell, Knoten und Kanten durch Einlesen der JSON-Daten)
 * Shadermanager
+* Texture Streaming ueber URL fuer Submission Content (Image)
 
 ## Josef
 * Struktur und Implementierung des Interfaces
