@@ -2,7 +2,6 @@
 
 ## Marcel
 * Visualisierung der Reddit-Daten in Graphenstruktur (Schichtenmodell, Knoten und Kanten durch Einlesen der JSON-Daten)
-* Streaming von Texturen (Knotentextur = Avatar des Autors)
 * Shadermanager
 
 ## Josef
