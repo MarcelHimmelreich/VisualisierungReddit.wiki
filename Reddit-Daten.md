@@ -14,7 +14,7 @@ Title
 
 URL
 
-Viwecount
+Viewcount
 
 Content
 
