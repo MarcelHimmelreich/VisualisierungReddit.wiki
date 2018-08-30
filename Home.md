@@ -1,5 +1,3 @@
-Welcome to the VisualisierungReddit wiki!
-
 # Visualisierung von Reddit Daten
 
 ## Darstellung
@@ -20,7 +18,7 @@ Welcome to the VisualisierungReddit wiki!
 * Schichten haben gleiche Abstände (ggf. Begrenzung auf maximal angezeigte Kommentare pro Schicht).
 * Zusammengehörige Kommentare werden mit Kanten verbunden.
 * Beitrag und Kommentare werden jeweils durch einen Knoten repräsentiert.
-* Dieser hat den Avatar des jeweiligen Autors als Textur.
+* Dieser hat den Avatar des jeweiligen Autors als Textur. (Oder alle Knoten einer Schicht haben die selbe Farbe.)
 * Knoten sind unterschiedlich groß abhängig von den Upvotes.
 * Im Knoten sind alle dazugehörigen Daten gespeichert. Ansicht in weiterem Fenster erst verfügbar durch Klick.
 * Durch Anvisieren eines Knotens, werden alle anderen Knoten (Kommentare) des selben Autors in einer Farbe (der Außenkante?) hervorgehoben.
