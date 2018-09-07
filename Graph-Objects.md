@@ -6,6 +6,7 @@ The graph object is the base node of the graph and holds all the replies.
 
 ## Important Variables
 **Submission submission**
+
 holds all the replies of the submission from the model class.
 
 # Node
