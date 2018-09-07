@@ -6,17 +6,17 @@
 
 float force
 
-__Force applied from the parent node to the current node
+_Force applied from the parent node to the current node_
 
 
 float force_neighbour
 
-__Force applied from the nearest neighbour to the current node
+_Force applied from the nearest neighbour to the current node_
 
 
 float force_sphere
 
-__Force applied from the origin of all nodes(the submission) to the current node
+_Force applied from the origin of all nodes(the submission) to the current node_
 
 
 float max_velocity
