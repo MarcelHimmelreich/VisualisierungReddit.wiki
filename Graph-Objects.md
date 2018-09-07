@@ -7,15 +7,15 @@ The following variables should be manipulated by the user in the program or is u
 
 **Comment comment**
 
-_the node holds a comment Class object including all the data from the json data_
+_the node holds a comment Class object including all the data from the json data(as reference from the original loaded data from the model class)_
 
 **List<GameObject> CommentNode**
 
-_the node holds all replies of the comment as Gameobjects_
+_the node holds all replies of the comment as Gameobjects(as reference from the original loaded data from the model class)_
 
 **List<GameObject> ParentCommentNode** 
 
-_the node holds all the replies of the parent node as Gameobjects(neighbours)_
+_the node holds all the replies of the parent node as Gameobjects(neighbours) (as reference from the original loaded data from the model class)_
 
 **float force**
 
