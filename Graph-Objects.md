@@ -3,6 +3,8 @@
 # Node
 
 ## Important Variables
+The following variables should be manipulated by the user in the program.
+
 
 **float force**
 
