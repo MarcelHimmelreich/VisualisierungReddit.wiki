@@ -5,15 +5,15 @@
 ## Important Variables
 The following variables should be manipulated by the user in the program or is useful in general.
 
-** Comment comment**
+**Comment comment**
 
 _the node holds a comment Class object including all the data from the json data_
 
-** List<GameObject> CommentNode**
+**List<GameObject> CommentNode**
 
 _the node holds all replies of the comment as Gameobjects_
 
-** List<GameObject> ParentCommentNode** 
+**List<GameObject> ParentCommentNode** 
 
 _the node holds all the replies of the parent node as Gameobjects(neighbours)_
 
