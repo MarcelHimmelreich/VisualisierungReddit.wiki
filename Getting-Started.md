@@ -6,7 +6,7 @@ Press the "Load" Button. If the loading is successfully then the interface menu 
 ## Step Three
 Press the "Create Graph" Button in order to load the first submission in the loaded json data.
 ## Step Four
-Manipulate the Graph using the "Creat Mesh" Button to spawn spheres and "Apply Transform" Button to change the scale of every sphere according to it's "likes" value.
+Manipulate the Graph using the "Create Mesh" Button to spawn spheres and "Apply Transform" Button to change the scale of every sphere according to it's "likes" value.
 
 # Other Requirements
 .NETFramework Version >=4
