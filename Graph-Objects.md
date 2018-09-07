@@ -3,8 +3,15 @@
 # Node
 
 ## Important Variables
-The following variables should be manipulated by the user in the program.
+The following variables should be manipulated by the user in the program or is useful in general.
 
+** Comment comment**
+_the node holds a comment Class object including all the data from the json data_
+
+** List<GameObject> CommentNode**
+_the node holds all replies of the comment as Gameobjects_
+** List<GameObject> ParentCommentNode** 
+_the node holds all the replies of the parent node as Gameobjects(neighbours)_
 
 **float force**
 
