@@ -1,6 +1,17 @@
 # Graph
+## General
+The Graph can create for every comment in the comment forest of the json data a node whi
+ch is possibly connected to it's child nodes.
+The graph object is the base node of the graph and holds all the replies.
+
+## Important Variables
+**Submission submission**
+holds all the replies of the submission from the model class.
 
 # Node
+## General
+The node object holds the comment data as reference and it is possible to apply physics like forces.
+It casts a line from itself to it's parent.
 
 ## Important Variables
 The following variables should be manipulated by the user in the program or is useful in general.
